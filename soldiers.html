@@ -1,0 +1,892 @@
+<!-- soldiers.html -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Compare Enlisted soldier classes, weapon choices, and squad sizes. Learn about engineer structures, perk points, and starting perks.">
+        <title>Enlisted Field Guide | Soldier Classes &amp; Perks</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Enlisted Field Guide</h1>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gameplay.html">Gameplay</a></li>
+                    <li><a href="weapons.html">Weapons &amp; Equipment</a></li>
+                    <li><a href="soldiers.html" aria-current="page">Soldier Classes &amp; Perks</a></li>
+                    <li><a href="maps.html">Maps</a></li>
+                    <li><a href="resources.html">Resources &amp; Tips</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+           <section class="introduction">
+                <h2>Soldier Classes &amp; Perks</h2>
+                <p>
+                    Each soldier class has a different role and access to specific
+                    weapons or equipment. Use the class chart to compare their
+                    abilities and squad compositions, then learn how perks can
+                    improve individual soldiers.
+                </p>
+            </section>
+
+            <section class="gameplay-section" id="soldier-classes">
+                <h2>Soldier Classes</h2>
+
+                <p>
+                    Squad sizes describe fully upgraded tech-tree squads unless
+                    otherwise noted. Specialists count toward the total squad size.
+                    Available specialist choices vary by squad and upgrade path.
+                    Event, premium, and legacy squads may differ.
+                </p>
+
+                <p>
+                    Soldiers can also carry pistols or revolvers when their sidearm
+                    slot is unlocked. Weapon choices depend on the faction and squad.
+                </p>
+
+                <div class="table-container">
+                    <table class="equipment-table class-table">
+                        <caption>Soldier roles, weapons, and squad sizes</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Class</th>
+                                <th scope="col">Class Icon</th>
+                                <th scope="col">Description</th>
+                                <th scope="col">Weapon Types</th>
+                                <th scope="col">Squad Size &amp; Specialists</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Rifleman</th>
+                                <td>
+                                    <img class="class-icon"
+                                    src="images/icons/rifleman.webp"
+                                    alt=""
+                                    width="40">
+                                </td>
+                                <td>
+                                    General infantry soldier suited to capturing
+                                    objectives and reinforcing the squad.
+                                </td>
+                                <td>
+                                    Bolt-action, semi-automatic, and select-fire
+                                    rifles; rifles with grenade launchers.
+                                </td>
+                                <td>
+                                    9 soldiers maximum, including up to
+                                    3 specialists from other classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Assaulter</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/assaulter.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Close-range fighter useful for clearing
+                                    buildings and pushing objectives.
+                                </td>
+                                <td>
+                                    Submachine guns, assault rifles, and shotguns.
+                                </td>
+                                <td>
+                                    7 soldiers maximum, including up to
+                                    4 Assaulters and 3 specialists from other classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Engineer</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/engineer.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Builds rally points, defensive structures,
+                                    and weapon emplacements.
+                                </td>
+                                <td>
+                                    Bolt-action, semi-automatic, and select-fire
+                                    rifles; shotguns.
+                                </td>
+                                <td>
+                                    6 soldiers maximum. Up to 2 specialists
+                                    from other classes can replace Engineers.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Medic</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/medic.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Heals soldiers and places medical supply crates.
+                                </td>
+                                <td>
+                                    Submachine guns, assault rifles, and shotguns.
+                                </td>
+                                <td>
+                                    5 Medics maximum; no other specialist classes
+                                    in standard tech-tree squads.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Sniper</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/sniper.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Uses scoped weapons to engage distant targets.
+                                </td>
+                                <td>
+                                    Scoped bolt-action and semi-automatic rifles;
+                                    designated scoped automatic weapons.
+                                </td>
+                                <td>
+                                    5 soldiers maximum, including up to 3 Snipers
+                                    and 2 specialists from other classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Machine Gunner</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/machine_gunner.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Provides sustained fire against infantry
+                                    and covers approaches.
+                                </td>
+                                <td>
+                                    Light and general-purpose machine guns.
+                                </td>
+                                <td>
+                                    7 soldiers maximum, including up to 3 Machine
+                                    Gunners and 3 specialists from other classes.
+                                    Remaining slots can be filled by Riflemen.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">AT Gunner</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/at_gunner.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Carries specialized weapons for attacking
+                                    armored vehicles.
+                                </td>
+                                <td>
+                                    Bolt-action, semi-automatic, and select-fire rifles;
+                                    anti-tank rifles or launchers.
+                                </td>
+                                <td>
+                                    6 soldiers maximum, including up to 3 AT Gunners
+                                    and 3 specialists from other classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Mortarman</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/mortarman.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Bombards enemy positions with indirect mortar fire.
+                                </td>
+                                <td>
+                                    Bolt-action, semi-automatic, and select-fire rifles;
+                                    mortars.
+                                </td>
+                                <td>
+                                    6 soldiers maximum, including up to 2 Mortarmen
+                                    and 3 specialists from other classes.
+                                    Remaining slots can be filled by Riflemen.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Flametrooper</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/flametrooper.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Uses a flamethrower to clear defended positions.
+                                </td>
+                                <td>
+                                    Bolt-action, semi-automatic, and select-fire rifles;
+                                    flamethrowers.
+                                </td>
+                                <td>
+                                    7 soldiers maximum, including up to 2 Flametroopers
+                                    and 3 specialists from other classes.
+                                    Remaining slots can be filled by Riflemen.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Radio Operator</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/radio_operator.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Calls in artillery support against enemy positions.
+                                </td>
+                                <td>
+                                    Bolt-action, semi-automatic, and select-fire rifles.
+                                </td>
+                                <td>
+                                    5 soldiers maximum. Up to 3 Radio Operators
+                                    and 3 specialist slots from other classes are
+                                    available, but the total cannot exceed 5 soldiers.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Tanker</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/tanker.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Crews tanks and other tracked combat vehicles.
+                                </td>
+                                <td>
+                                    Submachine guns and certain compact rifles,
+                                    such as the M1E5 Garand.
+                                </td>
+                                <td>
+                                    2–7 crew members, depending on the vehicle.
+                                    All are Tankers; no other specialist classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Fighter Pilot</th>
+                                <td>
+                                   <img class="class-icon"
+                                        src="images/icons/fighter_pilot.webp"
+                                        alt=""
+                                        width="40"> 
+                                </td>
+                                <td>
+                                    Flies fighter aircraft to intercept enemies
+                                    and support ground forces.
+                                </td>
+                                <td>
+                                    Submachine guns, shotguns, and certain
+                                    permitted compact firearms.
+                                </td>
+                                <td>
+                                    1 pilot in standard fighter squads;
+                                    no additional specialists.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Attacker Pilot</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/attacker_pilot.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Flies attack aircraft equipped for strikes
+                                    against ground targets.
+                                </td>
+                                <td>
+                                    Submachine guns, shotguns, and certain
+                                    permitted compact firearms.
+                                </td>
+                                <td>
+                                    1–7 crew members, depending on the aircraft.
+                                    Additional crew operate defensive guns;
+                                    no infantry specialist slots.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Rider</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/rider.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Operates motorcycles for transport
+                                    and mobile fire support.
+                                </td>
+                                <td>
+                                    Unscoped bolt-action, semi-automatic, and
+                                    select-fire rifles; submachine guns, assault
+                                    rifles, and shotguns. Excludes rifles
+                                    with grenade launchers.
+                                </td>
+                                <td>
+                                    2–3 soldiers, depending on squad upgrades.
+                                    Specialist choices share the 3-soldier limit.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Driver</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/driver.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Operates troop transports, APCs,
+                                    and off-road vehicles.
+                                </td>
+                                <td>
+                                    Unscoped bolt-action rifles, submachine guns,
+                                    and shotguns, with some individual weapon
+                                    exceptions. Excludes rifles with grenade launchers.
+                                </td>
+                                <td>
+                                    3–6 soldiers, depending on the vehicle and squad.
+                                    Off-road squads generally hold 3; transport
+                                    squads can hold 6, including the Driver
+                                    and other classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Paratrooper</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/paratrooper.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Deploys by parachute and obtains additional
+                                    equipment from a dropped supply box.
+                                </td>
+                                <td>
+                                    Squad-specific primary weapons, with specialist
+                                    weapons available from the supply box.
+                                    Some squads allow primary weapon changes.
+                                </td>
+                                <td>
+                                    6 Paratroopers. Specialist equipment comes
+                                    from the supply box rather than separately
+                                    recruited classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Guerrilla</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/guerrilla.webp"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Operates behind enemy lines and replenishes
+                                    ammunition when picking up weapons.
+                                </td>
+                                <td>
+                                    Unscoped bolt-action rifles, submachine guns,
+                                    and shotguns. Excludes rifles with
+                                    grenade launchers.
+                                </td>
+                                <td>
+                                    5 Guerrillas maximum; no slots for
+                                    other specialist classes.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Saboteur</th>
+                                <td>
+                                    <img class="class-icon"
+                                        src="images/icons/saboteur_icon_transparent.png"
+                                        alt=""
+                                        width="40">
+                                </td>
+                                <td>
+                                    Works alone behind enemy lines, using
+                                    enemy uniforms for disguise and
+                                    gathering intelligence.
+                                </td>
+                                <td>
+                                    Submachine guns, including the captured
+                                    weapon supplied with the squad.
+                                </td>
+                                <td>
+                                    1 Saboteur operating alone;
+                                    no additional soldiers.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    Vehicle squad size refers to soldiers in your squad,
+                    not the total number of passengers the vehicle can carry.
+                </p>
+
+                <p>
+                    Paratrooper and Saboteur squads are not available through
+                    the main tech tree. They must be obtained through events
+                    or special purchase opportunities using Gold.
+                    Availability varies, so these squads may not always
+                    be obtainable.
+                </p>
+            </section>
+            
+            <section class="gameplay-section" id="engineer-structures">
+                <h2>Engineer Structures</h2>
+
+                <p>
+                    Engineers use a construction hammer to build spawn points,
+                    supplies, and defenses. Available structures depend on
+                    the squad and its unlocked upgrades.
+                </p>
+
+                <figure class="gameplay-screenshot">
+                    <a href="images/engineer-structures.jpg">
+                        <img src="images/engineer-structures.jpg"
+                            alt="Engineer construction wheel showing rally points, ammunition boxes, defensive obstacles, and weapon emplacements.">
+                    </a>
+                    <figcaption>
+                        The construction wheel displays the structures available
+                        to this Engineer and their build limits.
+                        Select the image to view it at full size.
+                    </figcaption>
+                </figure>
+
+                <h3>Basic Structures</h3>
+
+                <ul>
+                    <li>
+                        <strong>Rally Point:</strong>
+                        Gives your team an additional place to spawn
+                        near the fighting.
+                    </li>
+                    <li>
+                        <strong>Ammunition Box:</strong>
+                        Allows soldiers to replenish ammunition.
+                    </li>
+                    <li>
+                        <strong>Sandbag Wall:</strong>
+                        Provides cover and reinforces defensive positions.
+                    </li>
+                    <li>
+                        <strong>Barbed Wire:</strong>
+                        Slows and injures soldiers moving through it.
+                    </li>
+                    <li>
+                        <strong>Czech Hedgehog:</strong>
+                        Blocks vehicles and helps control their approach routes.
+                    </li>
+                </ul>
+
+                <h3>Specialized Structures</h3>
+
+                <ul>
+                    <li>
+                        <strong>Machine Gun Nest:</strong>
+                        Provides a stationary weapon for covering approaches.
+                    </li>
+                    <li>
+                        <strong>Heavy Machine Gun:</strong>
+                        Delivers heavier fire against infantry and
+                        lightly armored targets.
+                    </li>
+                    <li>
+                        <strong>Anti-Tank Gun:</strong>
+                        Engages armored vehicles and can fire explosive
+                        shells against infantry.
+                    </li>
+                    <li>
+                        <strong>Anti-Aircraft Gun:</strong>
+                        Provides ground-based defense against aircraft.
+                    </li>
+                    <li>
+                        <strong>Ampulomet:</strong>
+                        Launches incendiary projectiles against enemy positions.
+                    </li>
+                </ul>
+
+                <p>
+                    Specialized structures require an eligible squad and
+                    the appropriate upgrades. Engineers in Machine Gunner
+                    squads can unlock heavy machine guns. Certain premium
+                    and event squads offer additional construction options.
+                </p>
+            </section>
+
+            <section class="gameplay-section" id="perks">
+                <h2>How Perks Work</h2>
+
+                <h3>Soldier Levels &amp; Perk Points</h3>
+                <p>
+                    Soldiers gain experience in battle and can reach level five,
+                    shown by five stars. As they level up, they receive more perk
+                    points. Personnel upgrades in the associated squad's upgrade
+                    tree unlock higher soldier levels.
+                </p>
+
+                <h3>Perk Categories</h3>
+                <p>
+                    Perk points are divided into three categories. Each has its
+                    own point allowance, so points cannot be transferred between
+                    categories.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Mobility:</strong>
+                        Movement and physical actions
+                    </li>
+                    <li>
+                        <strong>Vitality:</strong>
+                        Endurance and recovery
+                    </li>
+                    <li>
+                        <strong>Weapon Handling:</strong>
+                        Weapon control and combat performance
+                    </li>
+                </ul>
+
+                <h3>Perk Point Rolls</h3>
+                <p>
+                    Each class tier has a minimum and maximum number of perk
+                    points in each category. An individual soldier's points are
+                    randomly rolled within those limits, so soldiers of the
+                    same class and tier can have different totals.
+                </p>
+                <p>
+                    A perfectly rolled soldier has the maximum possible points
+                    in all three categories. More points allow for additional
+                    perks or stronger combinations, including expensive perks
+                    that soldiers with fewer points may be unable to afford.
+                    Compare soldiers at the same star level, since leveling up
+                    also increases their available points.
+                </p>
+
+                <figure class="gameplay-screenshot">
+                    <a href="images/soldier-perks.jpg">
+                        <img src="images/soldier-perks.jpg"
+                            alt="Soldier perk screen showing 17 Mobility, 18 Vitality, and 22 Weapon Handling points, all unallocated.">
+                    </a>
+                    <figcaption>
+                        Each perk category has a separate point allowance.
+                        Locked perk tiers display their spending requirements.
+                        Select the image to view it at full size.
+                    </figcaption>
+                </figure>
+
+                <h3>Choosing Your Perks</h3>
+                <p>
+                    Choose perks that support the soldier's role. An Engineer
+                    might benefit from faster construction, while a Machine
+                    Gunner might prioritize recoil control. Some perks have
+                    multiple levels, allowing you to spend additional points
+                    for a stronger effect.
+                </p>
+                <p>
+                    Selected perks can be reset for free. Perk presets let you
+                    save a preferred setup and apply it to other eligible soldiers.
+                </p>
+
+                <h3>Starting Perks</h3>
+                <p>
+                    Each class tier has a built-in starting perk in addition to
+                    its selectable perks. This bonus does not use the points
+                    available for selecting other perks. Different tiers of the
+                    same class can have different starting bonuses.
+                </p>
+            </section>
+
+            <section class="gameplay-section" id="starting-perks">
+                <h2>Starting Perks by Class</h2>
+
+                <p>
+                    Starting perks are built-in bonuses that do not use your
+                    selectable perk points. Event and premium soldiers may
+                    have different bonuses from those listed here.
+                </p>
+
+                <div class="table-container">
+                    <table class="equipment-table">
+                        <caption>Starting perks for each soldier class tier</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Class</th>
+                                <th scope="col">Class Tier</th>
+                                <th scope="col">Starting Perk</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Rifleman</th>
+                                <td>I</td>
+                                <td>
+                                    +10.5% speed of reducing shot spread
+                                    after quickly turning the firearm
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rifleman</th>
+                                <td>II</td>
+                                <td>+5.3% sprint speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rifleman</th>
+                                <td>III</td>
+                                <td>+15% medkit usage speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Assaulter</th>
+                                <td>I — legacy</td>
+                                <td>+35% climbing speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Assaulter</th>
+                                <td>II</td>
+                                <td>+35% stamina</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Assaulter</th>
+                                <td>III</td>
+                                <td>+100% health restored by a medkit</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Assaulter</th>
+                                <td>IV</td>
+                                <td>+12% firearm reload speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Engineer</th>
+                                <td>I</td>
+                                <td>
+                                    +21% movement speed while crawling or crouching
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Engineer</th>
+                                <td>II</td>
+                                <td>+35% stamina regeneration speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Medic</th>
+                                <td>I</td>
+                                <td>+3.5% run speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Machine Gunner</th>
+                                <td>I</td>
+                                <td>+3.5% run speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Machine Gunner</th>
+                                <td>II</td>
+                                <td>+7% weapon aim speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Machine Gunner</th>
+                                <td>III</td>
+                                <td>+100% health restored by a medkit</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Sniper</th>
+                                <td>I</td>
+                                <td>+14% maximum jump height</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Sniper</th>
+                                <td>II</td>
+                                <td>+35% breath-holding time while aiming</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Sniper</th>
+                                <td>III</td>
+                                <td>+4.8% firearm reload speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">AT Gunner</th>
+                                <td>I</td>
+                                <td>+17.5% speed of changing stance</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">AT Gunner</th>
+                                <td>II</td>
+                                <td>+17.5% grenade throwing range</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Mortarman</th>
+                                <td>I</td>
+                                <td>
+                                    −17.5% head-shaking effect from nearby explosions;
+                                    −8.8% concussion duration
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Flametrooper</th>
+                                <td>I</td>
+                                <td>+28% aim stability after receiving damage</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Flametrooper</th>
+                                <td>II</td>
+                                <td>+12.3% vitality</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Radio Operator</th>
+                                <td>I</td>
+                                <td>+17.5% weapon switching speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Radio Operator</th>
+                                <td>II</td>
+                                <td>+70% health restored by a medkit</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tanker</th>
+                                <td>I</td>
+                                <td>
+                                    +10% speed of entering, leaving, and
+                                    switching seats in a vehicle
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tanker</th>
+                                <td>II</td>
+                                <td>+7.5% vehicle repair speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tanker</th>
+                                <td>III</td>
+                                <td>+45% gear-shifting speed when driving</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Fighter Pilot</th>
+                                <td>I</td>
+                                <td>+5% flight stamina regeneration speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Fighter Pilot</th>
+                                <td>II</td>
+                                <td>+5.3% flight stamina</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Fighter Pilot</th>
+                                <td>III</td>
+                                <td>−10% strength of control loss after a blackout</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Attacker Pilot</th>
+                                <td>I</td>
+                                <td>−5% strength of control loss after a blackout</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Attacker Pilot</th>
+                                <td>II</td>
+                                <td>+10% angle of focused and peripheral vision</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Attacker Pilot</th>
+                                <td>III</td>
+                                <td>+21% flight stamina</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rider</th>
+                                <td>I</td>
+                                <td>+10.5% vehicle repair speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Driver</th>
+                                <td>I</td>
+                                <td>−35% speed loss after shifting gears when driving</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Driver</th>
+                                <td>II</td>
+                                <td>+35% gear-shifting speed when driving</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Guerrilla</th>
+                                <td>II</td>
+                                <td>+5.3% sprint speed</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Paratrooper</th>
+                                <td>Squad-specific</td>
+                                <td>
+                                    Varies by squad. Common bonuses include
+                                    +12.3% vitality or +35% stamina.
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Saboteur</th>
+                                <td>Event class</td>
+                                <td>+15% sprint speed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>
+               Enlisted Field Guide is an unofficial fan site and is not
+               affiliated with Darkflow Software or Gaijin Entertainment. 
+            </p>
+        </footer>
+        <dialog id="image-viewer" aria-label="Enlarged screenshot">
+            <button id="close-image" type="button"
+                    aria-label="Close enlarged screenshot">
+                &times;
+            </button>
+            <img id="enlarged-image" src="images/tank.jpg" alt="">
+        </dialog>
+        <script src="gameplay.js"></script>
+    </body>
+</html>
