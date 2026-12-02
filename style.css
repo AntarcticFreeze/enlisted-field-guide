@@ -325,6 +325,73 @@ footer p {
     margin-right: 12px;
 }
 
+/*Form*/
+#readiness-form {
+    max-width: 600px;
+}
+
+#readiness-form > label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#readiness-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 20px;
+    font: inherit;
+}
+
+#readiness-form fieldset {
+    min-width: 0;
+    padding: 16px;
+    margin: 0 0 20px;
+    border: 1px solid currentColor;
+}
+
+#readiness-form legend {
+    padding: 0 8px;
+    font-weight: bold;
+}
+
+#readiness-form fieldset label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+#readiness-form input[type="checkbox"] {
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+#readiness-form button {
+    padding: 10px 18px;
+    background-color: #333;
+    color: #fff;
+    border: 2px solid #333;
+    font: inherit;
+    cursor: pointer;
+}
+
+#readiness-form button:hover {
+    background-color: #555;
+}
+
+#readiness-form :focus-visible {
+    outline: 3px solid #b36b00;
+    outline-offset: 3px;
+}
+
+#readiness-status {
+    margin-top: 16px;
+    font-weight: bold;
+}
+
 
 @media screen and (max-width: 768px) {
     .guide-grid {

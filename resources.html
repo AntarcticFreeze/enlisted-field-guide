@@ -210,6 +210,52 @@
                     official announcements.
                 </p>
             </section>
+
+            <section class="gameplay-section" id="squad-checklist">
+                <h2>Squad Preparation Checklist</h2>
+                <p>
+                    Before entering a match, select your faction and review
+                    your preparation using the checklist below.
+                </p>
+
+                <form id="readiness-form">
+                    <label for="checklist-faction">Choose your faction:</label>
+                    <select id="checklist-faction" name="faction" required>
+                        <option value="">Select a faction</option>
+                        <option value="Germany">Germany</option>
+                        <option value="USA">USA</option>
+                        <option value="USSR">USSR</option>
+                        <option value="Japan">Japan</option>
+                    </select>
+
+                    <fieldset>
+                        <legend>Preparation checks</legend>
+
+                        <label>
+                            <input type="checkbox" name="preparation" value="br">
+                            Review your lineup's Battle Rating.
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="preparation" value="equipment">
+                            Equip soldiers with suitable weapons and supplies.
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="preparation" value="engineer">
+                            Include an engineer when available.
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="preparation" value="research">
+                            Select your research.
+                        </label>
+                    </fieldset>
+
+                    <button type="submit">Check Readiness</button>
+                    <p id="readiness-status" role="status"></p>
+                </form>
+            </section>
         </main>
         <footer>
             <p>
@@ -225,5 +271,6 @@
             <img id="enlarged-image" src="images/tank.jpg" alt="">
         </dialog>
         <script src="gameplay.js"></script>
+        <script src="resources.js"></script>
     </body>
 </html>
